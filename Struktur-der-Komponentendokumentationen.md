@@ -12,6 +12,8 @@ Detaillierte Informationen zur Barrierefreiheit der Komponente. Es sollten Grün
 ### Links und Referenzen
 Eine Liste von Links zu relevanten Quellen, die in der Regel Bezug zur Barrierefreiheit haben.
 
+Der erste Link sollte immer der Link in die Sample-App sein: `<ExampleLink component="..." />`
+
 ## Nutzung
 
 ### Tastatursteuerung
