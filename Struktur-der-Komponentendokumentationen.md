@@ -28,7 +28,7 @@ Häufig gestellte Fragen und typische Anwendungsbeispiele.
 ### Playground
 Interaktive Präsentation der Komponente mit ihren wichtigsten Eigenschaften zum Ausprobieren. Hier werden die Eigenschaften dargestellt, die auch auf der Präsentationsseite gezeigt werden.
 
-### Funktionalitäten (mit Code)
+### Funktionalitäten
 Detaillierte Beschreibung aller Funktionalitäten und Varianten der Komponente, unterstützt durch Code-Beispiele.
 
 ## Vergleich mit anderen Frameworks
