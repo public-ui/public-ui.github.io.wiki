@@ -3,7 +3,7 @@
 
 Allgemeine Beschreibung: Eine umfassende Erklärung der Komponente, unabhängig von KoliBri, einschließlich ihrer Hauptfunktionen und Einsatzmöglichkeiten.
 
-## Beispiel (Default)
+## Beispiel
 Darstellung der Komponente in ihrer grundlegenden Form ohne optionale Felder. Der zugrunde liegende Code kann eingeblendet werden.
 
 ## Barrierefreiheit
