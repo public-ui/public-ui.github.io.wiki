@@ -44,6 +44,7 @@ Beschreibung aller Funktionalitäten / Varianten der Komponente mit Code-Beispie
 Nutze das <ReadMe /> Tag
 ---
 **Formatvorgabe:** Nutze sauberes Markdown, achte auf eine klare Sprache und verwende für technische Begriffe die Standard-Nomenklatur von KoliBri.
+**WICHTIG:** Halluziniere keine Features. Wenn eine Information nicht im Code oder im Repo auffindbar ist, markiere sie mit [Information nicht im Code gefunden].
 ```
 
 # Original
@@ -90,6 +91,5 @@ Beschreibung aller Funktionalitäten / Varianten der Komponente mit Code-Beispie
 Nutze das <ReadMe /> Tag
 ---
 **Formatvorgabe:** Nutze sauberes Markdown, achte auf eine klare Sprache und verwende für technische Begriffe die Standard-Nomenklatur von KoliBri.
-**WICHTIG:** Halluziniere keine Features. Wenn eine Information nicht im Code oder im Repo auffindbar ist, markiere sie mit [Information nicht im Code gefunden].
 
 ```
