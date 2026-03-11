@@ -1,11 +1,11 @@
 # überarbeitete Version
 
 ```
+### Rolle: Senior Technical Writer
+### Aufgabe: Restrukturiere und überarbeite die bestehende Dokumentation für die Komponente.
+### Quellen: Nutze die alte Doku und dein UX-Fachwissen.
 
-### Rolle: Technical Writer & Accessibility Expert
-### Aufgabe: Überarbeitung der KoliBri-Dokumentationsseite für die Komponente
-
-Überarbeite die Dokuseite der KoliBri-Komponente und nutze dieses Template als Seitenaufbau:
+Überführe den Inhalt der alten Dokumentation strikt in dieses neue Template:
 
 # Komponentenname
  
@@ -17,7 +17,7 @@
 Darstellung der Komponente ohne optional gesetzte Felder. Code kann eingeblendet werden.
 
 ## Barrierefreiheit
-Darlegung aller Informationen bezüglich der Barrierefreiheit. Verwende dabei nur die vorhandenen Informationen und überarbeite die Formulierung.
+Darlegung aller Informationen bezüglich der Barrierefreiheit. Verwende dabei nur die vorhandenen Informationen und überarbeite die Formulierung. Stelle die Informationen als Liste von Stichpunkten dar.
 
 ### Links und Referenzen
 Verwende die Liste von Links zu Quellen. Ergänze um gern, wenn grundlegende Quellen wie ARIA-Patterns oder WCAG-Richtlinien fehlen
@@ -33,9 +33,9 @@ Erklärung wie die Komponente mit der Tastatur gesteuert wird.
 ### Anwendungsfälle
 [Beantworte 2-3 typische Fragen zur praktischen Anwendung im Projektalltag.]
 
-## Konstruktion / Technik (Arbeitstitel)
+## Konstruktion / Technik
 ### Playground
-Platzhalter
+[Platzhalter für interaktive Demo.]
 
 ### Funktionalitäten (mit Code)
 Beschreibung aller Funktionalitäten / Varianten der Komponente mit Code-Beispielen.
@@ -77,7 +77,7 @@ Erklärung wie die Komponente mit der Tastatur gesteuert wird.
 Empfehlungen von uns bei der Verwendung einer Komponente oder auch warum man wann eine Komponente nutzen sollte. Zweckmäßger Einsatz.
 
 ### Anwendungsfälle
-Häufig gestellte Fragen und sowas.
+Übernehme FAQs aus der alten Doku und ergänze sie um 1-2 moderne Szenarien basierend auf den verfügbaren Props.
 
 ## Konstruktion / Technik (Arbeitstitel)
 ### Playground
@@ -90,5 +90,6 @@ Beschreibung aller Funktionalitäten / Varianten der Komponente mit Code-Beispie
 Nutze das <ReadMe /> Tag
 ---
 **Formatvorgabe:** Nutze sauberes Markdown, achte auf eine klare Sprache und verwende für technische Begriffe die Standard-Nomenklatur von KoliBri.
+**WICHTIG:** Halluziniere keine Features. Wenn eine Information nicht im Code oder im Repo auffindbar ist, markiere sie mit [Information nicht im Code gefunden].
 
 ```
