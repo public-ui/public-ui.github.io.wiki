@@ -1,7 +1,7 @@
+```
 ### Rolle: Technical Writer & Accessibility Expert
 ### Aufgabe: Überarbeitung der KoliBri-Dokumentationsseite für die Komponente
 
-```
 Überarbeite die Dokuseite der KoliBri-Komponente und nutze dieses Template als Seitenaufbau:
 
 # Komponentenname
@@ -38,6 +38,7 @@ Beschreibung aller Funktionalitäten / Varianten der Komponente mit Code-Beispie
 
 ## API
 Nutze das <ReadMe /> Tag
-```
 ---
 **Formatvorgabe:** Nutze sauberes Markdown, achte auf eine klare Sprache und verwende für technische Begriffe die Standard-Nomenklatur von KoliBri.
+
+```
