@@ -24,21 +24,26 @@ Verwende die Liste von Links zu Quellen. Ergänze um gern, wenn grundlegende Que
 
 ## Verwendung
 ### Tastatursteuerung
-Erklärung wie die Komponente mit der Tastatur gesteuert wird.
+Erklärung wie die Komponente mit der Tastatur gesteuert wird. Darstellung als Tabelle mit den Spalten Taste und Funktion.
 
 ### Best Practices / Empfehlungen
-- [Wann sollte man diese Komponente nutzen?]
-- [Wann ist eine andere Komponente besser geeignet (Do's and Don'ts)?]
+[Wann sollte man diese Komponente nutzen?]
+[Wann ist eine andere Komponente besser geeignet (Do's and Don'ts)?]
 
 ### Anwendungsfälle
-[Beantworte 2-3 typische Fragen zur praktischen Anwendung im Projektalltag.]
+[Erstelle eine Liste mit typischen Anwendungsfällen und Einsatzgebieten für die Komponente.]
+
+### FAQ
+[Beantworte typische Fragen zur praktischen Anwendung im Projektalltag, sofern relevant.]
 
 ## Konstruktion / Technik
 ### Playground
 [Platzhalter für interaktive Demo.]
 
 ### Funktionalitäten (mit Code)
-Beschreibung aller Funktionalitäten / Varianten der Komponente mit Code-Beispielen.
+Beschreibung aller Funktionalitäten / Varianten der Komponente. Identifiziere relevante Funktionalitätsgruppen. Fasse zusammengehörige Properties wie z.B. _max-length und _max-length-behavior zusammen.
+Nutze dafür die bereits in der alten Dokumentation vorhandenen Preview Komponente.
+Orientiere dich dabei an den bestehenden Funktionalitäten und den als visibleProperties definierten Eigenschaften.
 
 ## API
 Nutze das <ReadMe /> Tag
